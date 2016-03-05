@@ -1,0 +1,3 @@
+# Welcome to the MixMore wiki!
+ Aqui Es donde he estado :D 
+<img src="http://chart.apis.google.com/chart?cht=map:fixed=-70,-180,80,180&chs=450x300&chf=bg,s,336699&chco=d0d0d0,cc0000&chd=s:999999999999999999999999999999999999999999999999999&chld=AD|BE|BG|HR|CZ|DK|FR|DE|GR|HU|IE|IT|LV|LU|MC|NL|NO|PT|PL|RO|RS|SI|ES|SE|GB|VA|AR|BZ|BO|BR|CA|CL|CO|CR|CU|EC|GT|MX|NI|PE|PR|US|UY|CN|TP|TR|AU|EG|KE|MR|MA" width="450" height="300" ><br/>visited 51 states (22.6%)<br/><a href="http://douweosinga.com/projects/visited?region=world">Create your own visited map of The World</a>
